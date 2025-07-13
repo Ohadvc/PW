@@ -1,0 +1,81 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "appointments-list;export-appointments-list---with-no-changes",
+        "keyword": "Scenario",
+        "line": 16,
+        "name": "export appointments list - with no changes",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1541874
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 17,
+            "name": "user create account and login to \"appointments list\" page via API",
+            "match": {
+              "location": "steps/desktop/accounts.js:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11535577083
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 19,
+            "name": "user exports appointments list",
+            "match": {
+              "location": "steps/desktop/scheduling/bookingsLists.js:5"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 394333,
+              "error_message": "TypeError: (intermediate value).goto(...).exportAppointments is not a function\n    at CustomWorld.<anonymous> (/Users/ohad/RubymineProjects/automation-pw 3/steps/desktop/scheduling/bookingsLists.js:6:41)\n    at CustomWorld.<anonymous> (/Users/ohad/RubymineProjects/automation-pw 3/runtime/world.js:194:18)\n    at CustomWorld.arity0 (/Users/ohad/RubymineProjects/automation-pw 3/node_modules/util-arity/arity.js:22:24)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "\"Bookings\" downloaded",
+            "match": {
+              "location": "steps/desktop/browser.js:8"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "failed",
+              "duration": 3313750,
+              "error_message": "page.goto: net::ERR_ABORTED at https://app.meet2know.com/app/appointment-list\nCall log:\n  \u001b[2m- navigating to \"https://app.meet2know.com/app/appointment-list\", waiting until \"load\"\u001b[22m\n\n    at AppointmentsList.goto (/Users/ohad/RubymineProjects/automation-pw 3/pages/page.js:31:29)"
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "appointments-list",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Appointments list",
+    "tags": [],
+    "uri": "features/time/appointments-list.feature"
+  }
+]

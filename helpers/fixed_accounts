@@ -1,0 +1,18 @@
+const fixedAccounts = {
+  stripe: {
+    type: 'stripe',
+    email: 'test5+autostripe@vmeetme.com',
+    name: 'fixed for stripe',
+    password: '123456',
+    package: 'Platinum',
+    pivot_uid: "tr7t21a036j7fgn6",
+    api_token: "581e22aae2d5c8df4bd5fc8a33d07d84204e50b3ea890bc527c01bf7f8409d42",
+    user_id: "6272039",
+  },
+};
+
+function getFixedAccount(type) {
+  return fixedAccounts[type];
+}
+
+module.exports.getFixedAccount = getFixedAccount;
